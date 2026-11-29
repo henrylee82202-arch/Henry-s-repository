@@ -21,6 +21,10 @@ A few reasons why this cover works for me in such a visceral way:
 > The verses corresponding to the arcs arriving at the same point (or leaving from the same point) were chosen in function of a very precise constraint; for example, those that end up at point D contain the word “man” ; those leaving from point D have the same grammatical structure, etc. . . . Using this figure, the reader may choose a priori the point of departure and the point of arrival, and look for “the shortest path.” He can also construct “Hamiltonian Poems,” which correspond to an itinerary in which each point is encountered once and only once. Thus, the Hamiltonian Path BADC gives: “No no says the offended lady I am not looking for the man who spits in the pitcher.” One can even construct quasi-Eulerian poems, traveling through the figure without passing twice by the same arc, and in maximizing the number of arcs used; fundamental, purely mathematical concepts from the Theory of Graphs furnish thus so many constraints. . . and the number of texts that may be constructed using the same figure is infinite!
 
 
+![[assets/TUNNEL.jpeg]]
+![[assets/Designing The Tunnel _ Dalkey Archive Press.pdf]]
+
+
 ### Related entries
 
  * [[Allegorical]]
