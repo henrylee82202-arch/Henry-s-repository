@@ -38,7 +38,7 @@ My dad used to keep around his Calvin and Hobbes collection when I was young. He
 
 ## Navigation
 
-- [Return to Category](index.md)
-- [Return to Homepage](../index.md)
+- [Return to Category](Homepage.md)
+- [Return to Homepage](Homepage.md)
 - [References](../references.md)
 

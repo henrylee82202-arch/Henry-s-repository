@@ -39,6 +39,6 @@ Some things I noticed:
 
 ## Navigation
 
-- [Return to Category](index.md)
-- [Return to Homepage](../index.md)
+- [Return to Category](Homepage.md)
+- [Return to Homepage](Homepage.md)
 - [References](../references.md)

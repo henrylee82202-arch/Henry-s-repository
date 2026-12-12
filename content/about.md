@@ -27,5 +27,5 @@ This is intended for people who want to read more but lack the inspiration to do
 
 ## Navigation
 
-- [Return to Homepage](index.md)
+- [Return to Homepage](Homepage.md)
 - [[references|References]]
