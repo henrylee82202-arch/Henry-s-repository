@@ -1,3 +1,24 @@
-# Comic book style book covers
+---
+title: Comic Book Style Covers
+date: 2026-12-11
+---
 
-* [[Comic book style/Comic book style|Comic book style]]
+## Book Cover Entries
+
+- [[Comic book style/La Dramaturge (1977)|La Dramaturge (1977)]]
+- [[The Authoritative Calvin and Hobbes (1998)]]
+- [[Comic book style/Watchmen (2019)|Watchmen (2019)]]
+
+## Related Categories
+
+- [[Pop art/index|Pop Art]]
+- [[Surreal/index|Surreal]]
+
+## Navigation
+
+- [Return to Homepage](../index.md)
+
+
+
+
+

@@ -1,7 +1,18 @@
-# Symbolic Book Covers
+---
+title: Symbolic Book Covers
+date: 2026-12-11
+---
 
-- [[Symbolic/Abstract|Abstract]]
-- [[Symbolic/Allegorical|Allegorical]]
-- [[Symbolic/Contextual|Contextual]]
-- [[Symbolic/Conventional|Conventional]]
-- [[Symbolic/Sexual|Sexual]]
+## Book Cover Entries
+
+- [[Symbolic/The Great Gatsby (1925)|The Great Gatsby (1925)]]
+- [[Symbolic/The Tunnel (1996)|The Tunnel (1996)]]
+
+## Related Categories
+
+- [[Surreal/index|Surreal]]
+- [[Literary/index|Literary]]
+
+## Navigation
+
+- [Return to Homepage](../index.md)
